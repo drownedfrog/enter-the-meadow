@@ -2,6 +2,10 @@
 
 A single-player Three.js survival game for desktop browsers. You and 23 rivals represent 12 districts. Each pair shares a clothing color. The last fighter alive wins.
 
+## How The Meadow started
+
+I made The Meadow as a Christmas surprise for a family member. The whole thing took about two hours of semi-vibe coding.
+
 ## Opening race
 
 All 24 fighters start unarmed on circular pedestals spaced 10 metres apart along an arc. The mouth of the steel cornucopia is 50 metres from each pedestal. When the three-second countdown ends, run toward the weapons on its apron or break away into cover.
