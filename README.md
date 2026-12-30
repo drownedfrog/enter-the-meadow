@@ -1,10 +1,24 @@
 # The Meadow
 
+> **Content note**
+>
+> There is no blood or gore. Characters have featureless faces and make no sound when they die. A cannon boom signals each elimination.
+
 A single-player Three.js survival game for desktop browsers. You and 23 rivals represent 12 districts. Each pair shares a clothing color. The last fighter alive wins.
+
+![The Meadow title screen with the player looking toward the steel cornucopia](assets/screenshots/title.jpg)
 
 ## How The Meadow started
 
 I made The Meadow as a Christmas surprise for a family member. The whole thing took about two hours of semi-vibe coding.
+
+## Screenshots
+
+| The countdown | The race for weapons |
+| --- | --- |
+| ![Aerial view of the fighters on their starting pedestals](assets/screenshots/start.jpg) | ![Rivals closing in on the weapons outside the cornucopia](assets/screenshots/rush.jpg) |
+| **Inside the cornucopia** | **Heading south** |
+| ![The player with a bow among scattered weapons and supply crates](assets/screenshots/loot.jpg) | ![The player running through wildflowers toward the southern valleys](assets/screenshots/south.jpg) |
 
 ## Opening race
 
